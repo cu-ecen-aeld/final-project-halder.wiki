@@ -34,7 +34,8 @@ Buildroot
 Raspberry Pi Zero W
 
 # Open Source Projects Used
-N/A
+- [Linux Kernel](https://www.kernel.org/)
+- [Buildroot](https://buildroot.org/)
 
 # Previously Discussed Content
 Assignment content:
@@ -49,8 +50,6 @@ Not sure at this point.
 N/A
 
 # Source Code Organization
-TBD: Modify the content below:
-
 Buildroot repository will be hosted at [default final project repository](https://github.com/cu-ecen-aeld/final-project-halder).
 
 Application code will be hosted in a repository at [personal GitHub]().
