@@ -56,4 +56,4 @@ Application code will be hosted in a repository at [personal GitHub]().
 
 
 # Schedule Page
-[to be created]().
+[Final Project Agile Schedule](https://github.com/users/halder/projects/2/views/1?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C369428154%5D&groupedBy%5BcolumnId%5D=369428154).
