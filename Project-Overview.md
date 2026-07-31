@@ -1,14 +1,14 @@
-# **Embedded Linux System Monitoring Appliance on Raspberry Pi Zero W**
+# **Embedded Linux System Monitoring Appliance on Raspberry Pi 4 Model B**
 
 # Overview
-Develop a custom Embedded Linux system for the Raspberry Pi Zero W using Buildroot. The system boots directly into a monitoring application that collects system metrics through a custom kernel module and exposes them through a lightweight web interface accessible over the local network.
+Develop a custom Embedded Linux system for the Raspberry Pi 4 Model B using Buildroot. The system boots directly into a monitoring application that collects system metrics through a custom kernel module and exposes them through a lightweight web interface accessible over the local network.
 
 The emphasis is on **Embedded Linux integration**, not web development.
 
 The goal is to get a deeper understanding of embedded development work.
 
 ```
-                 Raspberry Pi Zero W
+                Raspberry Pi 4 Model B
                          │
                 Buildroot Linux Image
                          │
@@ -31,7 +31,7 @@ The goal is to get a deeper understanding of embedded development work.
 Buildroot
 
 # Hardware Platform
-Raspberry Pi Zero W
+Raspberry Pi 4 Model B
 
 # Open Source Projects Used
 - [Linux Kernel](https://www.kernel.org/)
