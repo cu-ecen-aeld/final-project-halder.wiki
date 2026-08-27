@@ -14,14 +14,14 @@ The video demonstrates:
 
 ## Challenges
 My most difficult challenge when implementing this project were:
-* Challenge 1
-* Challenge 2
+* Getting Networking and WiFi to work on Pi
+* Gathering WiFi data -> turned out to be complicated and just a wrapper around existing broadcom-specific driver -> ditched idea
 * ...
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* Lesson 1
-* Lesson 2
+* Really understood driver development from course with this easier project (with how AESD char driver works, some of the kernel callbacks really didnt click for me, especially `ioctl`)
+* Tinkering with the Pi
 * ...
 
 

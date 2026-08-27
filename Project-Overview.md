@@ -41,10 +41,10 @@ Raspberry Pi 4 Model B
 Assignment content:
 
 - basic Buildroot repository structure will be re-used
-- aesdchar driver either re-used partially or as inspiration
+- aesdchar driver used as inspiration
 
 # New Content
-Not sure at this point.
+- using `.poll`
 
 # Shared Material
 N/A
