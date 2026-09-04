@@ -12,19 +12,19 @@ The goal is to get a deeper understanding of embedded development work.
                          │
                 Buildroot Linux Image
                          │
-                Custom Kernel Module
+               Custom Kernel Module (C)
                     (sysmon.ko)
                          │
                     /dev/sysmon
                          │
-                 User-space daemon
-                 (C or Python)
+                User-space daemon (C)
+                (Data logging to CSV)
                          │
-          ┌──────────────┴──────────────┐
-          │                             │
-      Data logging                 HTTP Server
-          │                             │
-       CSV/SQLite               Laptop/Phone Browser
+                HTTP Server (Python)
+                 (Flask web server)
+                         │
+                Laptop/Phone Browser
+                  (pi-sysmon.local)
 ```
 
 # Target Build System
@@ -42,9 +42,11 @@ Assignment content:
 
 - basic Buildroot repository structure will be re-used
 - aesdchar driver used as inspiration
+- daemonization of aesdsocket as reference
 
 # New Content
 - using `.poll`
+- network / WiFi config
 
 # Shared Material
 N/A
