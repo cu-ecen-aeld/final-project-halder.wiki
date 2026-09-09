@@ -1,6 +1,6 @@
 # Overview
 
-This page provides a demo video of the AESD Final Project _System Monitoring App_.
+This page provides a demo video of the AESD Final Project _System Monitoring Kernel Module_.
 
 # Video Outline
 See [Google Drive Video Demo](https://drive.google.com/file/d/1AKH74tZUlblzqSSR1F1-hJul1Gv-_LoZ/view?usp=sharing)
