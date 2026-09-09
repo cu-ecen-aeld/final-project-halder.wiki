@@ -3,7 +3,7 @@
 This page provides a demo video of the AESD Final Project _System Monitoring App_.
 
 # Video Outline
-See [YouTube Video Demo](https://drive.google.com/file/d/1AKH74tZUlblzqSSR1F1-hJul1Gv-_LoZ/view?usp=sharing)
+See [Google Drive Video Demo](https://drive.google.com/file/d/1AKH74tZUlblzqSSR1F1-hJul1Gv-_LoZ/view?usp=sharing)
 
 The video demonstrates:
 * Overview of project architecture
