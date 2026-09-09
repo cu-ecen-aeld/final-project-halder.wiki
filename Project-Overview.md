@@ -8,11 +8,11 @@ The emphasis is on **Embedded Linux integration**, not web development.
 The goal is to get a deeper understanding of embedded development work.
 
 ```
-                Raspberry Pi 4 Model B
+               Raspberry Pi 4 Model B
                          │
                 Buildroot Linux Image
                          │
-               Custom Kernel Module (C)
+              Custom Kernel Module (C)
                     (sysmon.ko)
                          │
                     /dev/sysmon
@@ -45,16 +45,19 @@ Assignment content:
 - daemonization of aesdsocket as reference
 
 # New Content
-- using `.poll`
-- network / WiFi config
+- `.poll` callback and functionality in user space
+- Network / WiFi config
 
 # Shared Material
 N/A
 
 # Source Code Organization
-Buildroot repository will be hosted at [default final project repository](https://github.com/cu-ecen-aeld/final-project-halder).
-
-Application code will be hosted in a repository at [personal GitHub]().
+Buildroot repository will be hosted at [default final project repository](https://github.com/cu-ecen-aeld/final-project-halder).\
+Application code will also be hosted there under:
+- Kernel module: [sysmon/kernel](https://github.com/cu-ecen-aeld/final-project-halder/tree/main/sysmon/kernel)
+- User space daemon: [sysmon/daemon](https://github.com/cu-ecen-aeld/final-project-halder/tree/main/sysmon/daemon)
+- Web dashboard: [dashboard](https://github.com/cu-ecen-aeld/final-project-halder/tree/main/dashboard)
+- Manual tests: [test](https://github.com/cu-ecen-aeld/final-project-halder/tree/main/test)
 
 
 # Schedule Page
